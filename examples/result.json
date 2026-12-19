@@ -1,0 +1,11 @@
+{
+  "config": {
+    "dataset": "iris",
+    "model": "logistic_regression",
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "metric": "accuracy",
+  "value": 0.9333333333333333,
+  "status": "success"
+}
